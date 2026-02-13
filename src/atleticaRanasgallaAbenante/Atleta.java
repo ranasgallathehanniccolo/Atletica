@@ -15,7 +15,7 @@ public abstract class Atleta {
     protected int prestazione;
     protected String tipoAtleta;
 /**
- * 
+ * costruttore
  * @param nome
  * @param numero
  * @param nazionalita
@@ -61,6 +61,9 @@ public abstract class Atleta {
     public void setPrestazione(int prestazione) {
         this.prestazione = prestazione;
     }
-    
+/**
+ * l'atleta sceglie il tipo di gara che vuole partecipare
+ * @param tipoGara 
+ */
     public abstract void sceltaGara(String tipoGara);
 }
